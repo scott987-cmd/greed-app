@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Greed — a push-your-luck card game</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:0;
+    font:16px/1.75 -apple-system,"PingFang SC","Helvetica Neue",sans-serif;
+    background:linear-gradient(180deg,#1a1206 0%,#080502 100%);
+    color:#f0e6d2; min-height:100vh; }
+  .wrap { max-width:720px; margin:0 auto; padding:56px 24px 80px; }
+  h1 { font-size:34px; letter-spacing:1px; margin:0 0 4px; color:#e8b64c; }
+  .sub { color:#9a8464; font-size:14px; margin-bottom:40px; }
+  h2 { font-size:19px; margin:44px 0 12px; color:#e8b64c; }
+  p,li { color:#d8ccb4; } ul { padding-left:22px; } a { color:#e8b64c; }
+  .card { background:rgba(255,255,255,.04); border:1px solid rgba(232,182,76,.14);
+          border-radius:16px; padding:18px 20px; margin:14px 0; }
+  .card h3 { margin:0 0 4px; font-size:16px; color:#f0e6d2; }
+  .card p { color:#a8967a; }
+  footer { margin-top:60px; padding-top:24px; border-top:1px solid rgba(232,182,76,.12);
+           color:#7d6c52; font-size:13px; }
+  .langbar { display:flex; gap:10px; margin:-26px 0 40px; font-size:13px; }
+  .langbar a { display:inline-block; padding:5px 12px; border-radius:999px;
+               background:rgba(255,255,255,.06); text-decoration:none;
+               border:1px solid rgba(232,182,76,.16); }
+  .rule { margin:72px 0 0; border:0; border-top:1px solid rgba(232,182,76,.12); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- 英文在前。这个 App 不在中国大陆上架，能装它的人全部在海外；
+       审核也是看英文。中文完整版跟在下面，不折叠、不靠 JS。 -->
+  <h1 id="en">Greed</h1>
+  <div class="sub">A dragon sleeps beneath five floors of gold. Every card you flip is a choice.</div>
+  <div class="langbar"><a href="#zh">中文</a><a href="privacy.html">Privacy</a></div>
+
+  <h2>How it works</h2>
+  <p>Flip a card and it goes into your haul. Flip another and it might too — or it might
+  stir what sleeps below. Three strikes and the dragon takes everything you are carrying.</p>
+  <p>You can stop at any time. <strong>Cash Out</strong> keeps your gold and ends the run.
+  <strong>Bank &amp; Descend</strong> keeps it and drops you a floor deeper, where the cards
+  are richer and the fuse is shorter. The whole game is the question of which one, and when.</p>
+
+  <h2>Common questions</h2>
+  <div class="card"><h3>Does it need a network?</h3>
+    <p>No. Everything runs on device. No account, no server, no ads.</p></div>
+  <div class="card"><h3>Will I lose my run if I quit?</h3>
+    <p>No. The run is saved as you play. Reopen the app and pick <em>Continue Run</em>.</p></div>
+  <div class="card"><h3>Can I turn the music off?</h3>
+    <p>Settings has separate switches for music and sound effects.</p></div>
+  <div class="card"><h3>Is there a way to lose everything?</h3>
+    <p>Yes, and that is the point. The alert meter tells you exactly how close you are.
+    It never tells you what the next card is.</p></div>
+
+  <h2>Support</h2>
+  <p>Email me: <a href="mailto:940662497@qq.com">940662497@qq.com</a></p>
+  <p>Bug reports are welcome — please say which floor you were on and what the card was.</p>
+
+  <hr class="rule">
+
+  <h1 id="zh">贪婪之匣</h1>
+  <div class="sub">巨龙沉睡在五层黄金之下。你翻的每一张牌都是一次选择。</div>
+  <div class="langbar"><a href="#en">English</a><a href="privacy.html">隐私</a></div>
+
+  <h2>怎么玩</h2>
+  <p>翻一张牌，它就进你的行囊。再翻一张，可能还是收获，也可能惊动下面睡着的东西。
+  警戒满三格，巨龙醒来，你身上的全部归零。</p>
+  <p>你随时可以停。<strong>带走离场</strong>保住金币、结束这一局；
+  <strong>入袋下潜</strong>同样保住金币，但把你送进更深一层——牌更肥，引线更短。
+  这个游戏的全部就是：选哪个，以及什么时候选。</p>
+
+  <h2>常见问题</h2>
+  <div class="card"><h3>需要联网吗？</h3><p>不需要。全部在本机运行，没有账号、没有服务器、没有广告。</p></div>
+  <div class="card"><h3>退出会丢进度吗？</h3><p>不会。边玩边存，重开选「继续上一局」即可。</p></div>
+  <div class="card"><h3>能关音乐吗？</h3><p>设置里音乐和音效是两个独立开关。</p></div>
+  <div class="card"><h3>真的会输光吗？</h3><p>会，而且这正是它的核心。警戒条会如实告诉你离翻车有多近，
+    但永远不告诉你下一张是什么。</p></div>
+
+  <h2>支持</h2>
+  <p>直接发邮件：<a href="mailto:940662497@qq.com">940662497@qq.com</a></p>
+  <p>欢迎报 bug——麻烦说明当时在第几层、翻到的是什么牌。</p>
+
+  <footer>Greed · scott987-cmd · 独立开发</footer>
+</div>
+</body>
+</html>
